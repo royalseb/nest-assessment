@@ -1,0 +1,7 @@
+npm install --no-bin-links --unsafe-perm -> Will install all dependencies -> takes 10 to 15 min
+
+localhost:5500/index.html -> To run the index.html file on browser preview
+
+node parser.js -> To run the test cases
+
+You need to use CTRL+Shift+B - command compulsorily on code IDE, before final submission as well. This will push or save the updated contents in the internal git/repository, and will be used to evaluate the code quality.

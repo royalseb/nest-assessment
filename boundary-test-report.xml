@@ -1,0 +1,8 @@
+<?xml version="1.0"?>
+<test-cases>
+  <case>
+    <test-case-type>Passed</test-case-type>
+    <name>CSS h1 Styles Test</name>
+    <status>Passed</status>
+  </case>
+</test-cases>
